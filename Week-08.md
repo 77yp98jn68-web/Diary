@@ -30,12 +30,12 @@ In the meantime our design moved on to a bolder audioguide look: big headlines, 
 
 Next we wanted the screens to feel less static, but without making them complicated. We added:
 
-content that fades in one element after another
-the tower growing up from the ground when the screen opens
-the height counting up to 161.53 m
-a pulsing dot next to "Audioguide" as a subtle "live" signal
-buttons that react when you tap them
-the four master builders shown as round initials (HP, UE, BE, AB)
+- content that fades in one element after another
+- the tower growing up from the ground when the screen opens
+- the height counting up to 161.53 m
+- a pulsing dot next to "Audioguide" as a subtle "live" signal
+- buttons that react when you tap them
+- the four master builders shown as round initials (HP, UE, BE, AB)
 
 **Next steps**
 Fill in the missing info (duration, number of steps), build the actual tour screen behind "Aufstieg starten", and connect the audio for the four master builders.
