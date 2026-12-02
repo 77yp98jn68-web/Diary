@@ -20,7 +20,7 @@ We will use this weekly diary to document our progress, ideas, research, decisio
 - [Week 06](Week-06.md)
 - [Week 07](Week-07.md)
 - [Week 08](Week-08.md)
-- Week 09
+- [Week 09](Week-09.md)
 - Week 10
 - Week 11
 - Week 12
