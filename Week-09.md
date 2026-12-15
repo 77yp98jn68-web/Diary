@@ -7,12 +7,6 @@
 - Audio Script 
  
 
-##  Process
-
-What did we do?
-
-This week
-
 ## Script
 
 **Teil 1 – Heinrich Parler: „Der erste Stein“**
@@ -175,6 +169,6 @@ hast sie dir verdient.
 [SOUND: Glocken klingen langsam aus, nur noch Wind]
 
 
-**Next steps**
+
 
 
