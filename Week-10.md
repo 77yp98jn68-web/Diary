@@ -13,7 +13,7 @@
 
 What did we do?
 
-This week our task was to build a first Prototype of the Webapp.
+This week our task was to build the first Prototype of the Webapp.
 
 ## Homescreen
 
